@@ -21,8 +21,8 @@ ArtWalk allows users to search, sign up for, and bookmark different art tours ha
 * Tags will be stored for search purposes
 ## 7. Bookmark Events (1 day)
 * Logged in users can bookmark events to save
-## 8. Google Maps Integration
+## 8. Google Maps Integration (1 day)
 * Event Locations will be shown on Google Maps
-## 8. Search
+## 8. Search (2 days)
 * Anyone can search for public events
 * Private events are only accessibly via a link
