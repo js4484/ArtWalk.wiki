@@ -50,9 +50,8 @@
 | `created_at` | datetime     |   not null|
 | `updated_at` | datetime      |   not null|
 * index on `[:event_title, :event_date], unique: true`
-
-*organizer_id references `users`
-*tickets stored as an object, where entries are {ticket_name: [qty, price, country, currency, refund_policy]}
+* organizer_id references `users`
+* tickets stored as an object, where entries are "{ticket_name: [qty, price, country, currency, refund_policy]}"
 
 
 ## `bookmarks`
