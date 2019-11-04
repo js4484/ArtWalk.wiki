@@ -1,7 +1,6 @@
 # MVP List
-======
 
-ArtWalk allows users to search, sign up for, and bookmark different art tours happening around the city;
+ArtWalk allows users to search, sign up for, and bookmark different art tours happening around New York City
 
 
 ## 1. New account creation, login, and guest/demo login (2 days)
