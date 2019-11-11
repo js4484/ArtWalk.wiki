@@ -10,7 +10,7 @@
 | `photo`      | string     |  |
 | `contact_info`  | array     |  |
 | `email_prefs`  | array     | not null |
-| `payment_methods`  | array     | |
+| `payment_methods`  | jsonb     | |
 | `favorite_tags`  | array     |  |
 | `linked_accts`  | array     |  |
 | `description`      | text     |  |
