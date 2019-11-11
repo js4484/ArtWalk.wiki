@@ -3,7 +3,7 @@
 * `GET / StaticPagesController#root`
 ## API Endpoints
 ### `users`
-* `GET /api/users` - returns the user information
+* `GET /api/users/:user_id` - returns the user information
 * `POST /api/users` - sign up
 * `GET /api/:user_id/events` - returns events attended by user
 * `GET /api/:user_id/organizing` - returns events attended by user
