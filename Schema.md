@@ -44,14 +44,46 @@
 | `event_type`      | string      |   not null |
 | `event_topic`      | string      |   not null |
 | `tags`      | array      |  |
-| `tickets`      | json      |   |
+| `ticket_num`      | integer      | |
+| `ticket_price`      | integer      |   |
+| `ticket_country`      | string      |   |
+| `ticket_currency`      | string      |   |
+| `refund_policy`      | integer      |   |
 | `private_event`      | boolean      |   not null, default: false |
 | `show_remaining_tickets`      | boolean      |   not null, default: false |
 | `created_at` | datetime     |   not null|
 | `updated_at` | datetime      |   not null|
 * index on `[:event_title, :event_date], unique: true`
 * organizer_id references `users`
-* tickets stored as an object, where entries are "{ticket_name: [qty, price, country, currency, refund_policy]}"
+
+## `tickets`
+| column name        | 	data type           | details  |
+| ------------- |:-------------:| -----:|
+| `id`      | integer | not null, primary key |
+| `event_id`      | integer     |  not null, indexed, foreign key |
+| `user_id` | integer     |   not null, indexed, foreign key|
+* index on `[:event_id, :user_id], unique: true`
+* `user_id` references `users`
+* `event_id` references `events`
+
+## `categories`
+| column name        | 	data type           | details  |
+| ------------- |:-------------:| -----:|
+| `id`      | integer | not null, primary key |
+| `event_id`      | integer     |  not null, indexed, foreign key |
+| `cat_name` | string     |   |
+* index on `[:event_id, :cat_name], unique: true`
+* `event_id` references `events`
+
+## `tags`
+| column name        | 	data type           | details  |
+| ------------- |:-------------:| -----:|
+| `id`      | integer | not null, primary key |
+| `event_id`      | integer     |  not null, indexed, foreign key |
+| `tag_name` | string     |   |
+* index on `[:event_id, tag_name], unique: true`
+* `event_id` references `events`
+
 
 
 ## `bookmarks`
