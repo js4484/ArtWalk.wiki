@@ -12,7 +12,7 @@
 | `email_prefs`  | array     | not null |
 | `payment_methods`  | jsonb     | |
 | `favorite_tags`  | array     |  |
-| `linked_accts`  | array     |  |
+| `linked_accts`  | jsonb     |  |
 | `description`      | text     |  |
 | `password_digest` |string      |   not null |
 | `session_token`      | string      |   not null, indexed, unique |
