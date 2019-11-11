@@ -7,7 +7,7 @@
 | `email`      | string     |  not null, indexed, unique|
 | `first_name`      | string     |  not null|
 | `last_name`      | string     |  not null|
-| `photo`      | array     |  |
+| `photo`      | string     |  |
 | `contact_info`  | array     |  |
 | `email_prefs`  | array     | not null |
 | `payment_methods`  | array     | |
