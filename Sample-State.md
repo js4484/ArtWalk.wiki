@@ -54,7 +54,11 @@
     eventType: "museum"
     eventTopic: "painting"
     tags: ["met", "painting", "french", "museum"]
-    tickets: {"default", [30, 0, USA, USD, 3]}
+    ticket_num: 30
+    ticket_price: 0
+    ticket_country: USA
+    ticket_currency: USD
+    refund_policy: 3
     privateEvent: false
     show_remaining_tickets: false
     },
@@ -79,7 +83,11 @@
     eventType: "cityTour"
     eventTopic: "statues"
     tags: ["downtown", "sculpture", "american", "city"]
-    tickets: {"default", [25, 0, USA, USD, 1]}
+    ticket_num: 25
+    ticket_price: 0
+    ticket_country: USA
+    ticket_currency: USD
+    refund_policy: 1
     privateEvent: false
     show_remaining_tickets: false
    },
@@ -104,11 +112,86 @@
     eventType: "studioVisit"
     eventTopic: "painting"
     tags: ["downtown", "soho", "painting", "american", "studioVisit", "city"]
-    tickets: {"Studio Tour", [25, 30, USA, USD, 2]}
+    ticket_num: 25
+    ticket_price:30
+    ticket_country: USA
+    ticket_currency: USD
+    refund_policy: 2
     privateEvent: false
     show_remaining_tickets: true
    }
   }, 
+  tickets {
+    1: {
+      id: 1
+      event_id: 1,
+      user_id: 1
+    },
+    2: {
+      id: 2
+      event_id: 1,
+      user_id: 2
+    }
+  },
+  categories {
+    1: {
+      id: 1
+      event_id: 1
+      cat_name: "museum"
+    },
+    2: {
+      id: 2
+      event_id: 2
+      cat_name: "cityTour"
+    },
+    3: {
+      id: 3
+      event_id: 3
+      cat_name: "studioVisit"
+    }
+  },
+  tags {
+    1: {
+      id: 1
+      event_id: 1
+      tag_name: "museum"
+    },
+    2: {
+      id: 2
+      event_id: 1
+      tag_name: "met"
+    },
+    3: {
+      id: 3
+      event_id: 1
+      tag_name: "painting"
+    },
+    4: {
+      id: 4
+      event_id: 1
+      tag_name: "french"
+    },
+    5: {
+      id: 5
+      event_id: 2
+      cat_name: "sculpture"
+    },
+    6: {
+      id: 6
+      event_id: 2
+      tag_name: "american"
+    },
+    7: {
+      id: 7
+      event_id: 2
+      tag_name: "downtown"
+    },
+    8: {
+      id: 8
+      event_id: 2
+      tag_name: "city"
+    }
+  },
   bookmarks {
    1: {
         likerId: 1,
