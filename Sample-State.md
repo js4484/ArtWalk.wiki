@@ -14,7 +14,7 @@
      emailPrefs: [true, false, false, false],
      paymentMethods: {visa: XXXXXXXXXX, masterCard: XXXXXXXXXX}
      favoriteTags: [museum, contemporary, irreverent],
-     linkedAccts: [{facebook: XXXXX}, {twitter: XXXX}],
+     linkedAccts: {facebook: XXXXX, twitter: XXXX}
      description: null
     },
     2: {
@@ -27,7 +27,7 @@
      emailPrefs: [false, true, false, false],
      paymentMethods: {amEx: XXXXXXXXXX}
      favoriteTags: [monument, impressionism],
-     linkedAccts: [{facebook: XXXXX}, {twitter: XXXX}],
+     linkedAccts: {facebook: XXXXX, twitter: XXXX}
      description: "Ranked first amongst Fordham's class of 2007 'ones to watch', Bobby loves to reminisce about 
         the 'what ifs' while speedily walking past art"
     }
