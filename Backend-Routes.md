@@ -6,7 +6,7 @@
 * `GET /api/users/:user_id` - returns the user information
 * `POST /api/users` - sign up
 * `GET /api/:user_id/events` - returns events attended by user
-* `GET /api/:user_id/organizing` - returns events attended by user
+* `GET /api/:user_id/organizing` - returns events organized by user
 ### `session`
 * `POST /api/session` - log in
 * `DELETE /api/session` - log out
